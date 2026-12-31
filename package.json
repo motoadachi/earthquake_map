@@ -1,6 +1,6 @@
 {
   "name": "earthquake_map",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "private": true,
   "description": "This app shows earthquakes with magnitude and depth.",
   "author": "Motohisa Adachi",

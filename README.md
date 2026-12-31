@@ -7,7 +7,7 @@ On the map, the size and color of a circle show the magnitude, and the length of
 ![Earthquake Map showing magnitude 4+ earthquakes around Japan, July 20 to August 2, 2016](docs/screenshot.png)
 
 ### Version
-2.0.0
+3.0.0
 
 ### Tech
 
